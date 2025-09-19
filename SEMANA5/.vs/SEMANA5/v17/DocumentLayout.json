@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\NOSEQPONERR\\SEMANA5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E6CCF40-DD68-468A-ADD6-EA5AC9AB7512}|SEMANA5\\SEMANA5.pyproj|C:\\Users\\UPN\\Desktop\\NOSEQPONERR\\SEMANA5\\SEMANA5\\SEMANA5.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6E6CCF40-DD68-468A-ADD6-EA5AC9AB7512}|SEMANA5\\SEMANA5.pyproj|solutionrelative:SEMANA5\\SEMANA5.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SEMANA5.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\NOSEQPONERR\\SEMANA5\\SEMANA5\\SEMANA5.py",
+              "RelativeDocumentMoniker": "SEMANA5\\SEMANA5.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\NOSEQPONERR\\SEMANA5\\SEMANA5\\SEMANA5.py",
+              "RelativeToolTip": "SEMANA5\\SEMANA5.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-19T13:38:30.165Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
